@@ -2,7 +2,7 @@
 
 ## Consignes
 
-Écrire une fonction `maximum` qui prend en paramètre un tableau de nombres et retourne le plus grand élément du tableau.
+Écrivez une fonction `maximum` qui prend en paramètre un tableau de nombres et retourne le plus grand élément du tableau.
 
 **Signature de la fonction :**
 
